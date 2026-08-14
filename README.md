@@ -93,4 +93,4 @@ During login, the submitted password is compared with the BCrypt hash stored in 
 
 ## Notes
 
-This project is intended for learning and experimentation. It was intentionally created as a lightweight backend example to practice Spring MVC, service-layer design, database integration, and security basics in English.
+This project is intended for learning and experimentation. It was created as a lightweight backend example to practice Spring MVC, service-layer design, database integration, and security basics.
